@@ -38,7 +38,7 @@
 
   <main class="doc narrow">
     <h1>How Knowsie scores food</h1>
-    <p class="meta">Last updated 30 November 2026</p>
+    <p class="meta">Last updated <release day></p>
 
     <p>No mystery numbers here. A score is only useful if you can see where it comes from, so this page lays out how Knowsie scores food, with the exact points. In the app, each product&rsquo;s score breakdown shows what took points off, and you can tap any rated ingredient to see why it&rsquo;s there. The base score is the same for everyone, and brands can&rsquo;t pay for a better one. Ever. Places among alternatives and in lists are never sold.</p>
 
@@ -78,14 +78,15 @@
           <tr><td>Fermented-food bonus</td><td class="num">+5</td></tr>
         </tbody>
         <tbody>
-          <tr><th scope="rowgroup" colspan="3">Kinds of food with a ceiling</th></tr>
+          <tr><th scope="rowgroup" colspan="3">Kinds of food with a ceiling or a hold</th></tr>
           <tr><td>Chips and similar snacks</td><td class="num">&minus;25</td><td>Then a score of 75 at most</td></tr>
           <tr><td>A sugar, honey or syrup, sold as itself</td><td class="num">None</td><td>A score of 50 at most</td></tr>
           <tr><td>An alcoholic drink (over 0.5% alcohol)</td><td class="num">None</td><td>A score of 35 at most</td></tr>
+          <tr><td>Yogurt, milk, dried fruit, nuts and seeds, juice, or fruit and vegetables in syrup, with sugar or a flavoring added</td><td class="num">None</td><td>A score of 75 at most</td></tr>
         </tbody>
       </table>
     </div>
-    <p>On top of the points, some ingredients cap the score, and these kinds of food have a ceiling. More on <a href="#caps">caps</a> and <a href="#ceilings">ceilings</a> below.</p>
+    <p>On top of the points, some ingredients cap the score, some kinds of food have a ceiling, and foods that are usually one ingredient are held at 75 once sugar or a flavoring is added. More on <a href="#caps">caps</a>, <a href="#ceilings">ceilings</a> and <a href="#one-ingredient">that hold</a> below.</p>
 
     <h3 id="processing">Processing</h3>
     <p>Every ingredient in our database has a processing level from 1 to 4:</p>
@@ -173,6 +174,9 @@
       <li><strong>Alcoholic drinks:</strong> beer, wine, cider, spirits and other drinks with more than 0.5% alcohol by volume score 35 at most, in Avoid, however strong or light they are. When the label gives no figure, a drink sold as beer, wine, cider or spirits counts too. We score these drinks even when there&rsquo;s no ingredient list. Then, if you&rsquo;ve set allergens or a diet, the app tells you it can&rsquo;t check the drink for them. Drinks with 0.5% or less, like alcohol-free beer, have no ceiling, and neither does food made with alcohol, like a rum cake or cooking wine. Both show on the Alcohol watch list, if you&rsquo;ve picked it.</li>
     </ul>
     <p>A product gets one ceiling at most, the strictest that applies. Your goals can lower a product under its ceiling, but never lift it above: organic plain chips with &ldquo;Prefer organic&rdquo; (+10) would reach 80, and score 75.</p>
+
+    <h3 id="one-ingredient">Foods that are usually one ingredient</h3>
+    <p>Yogurt and other fermented milks (kefir, skyr, quark, fromage frais and cottage cheese among them), milk and cream, dried and candied fruit, nuts and seeds, juices and smoothies, and fruit and vegetables in syrup or with sugar, like fruit cups, applesauce, compote, sweetcorn or peas, are usually one ingredient. With sugar or a flavoring added, they score 75 at most, in Occasional. Sugar counts when the ingredient list names one, unless the label&rsquo;s own figures put it at 2 g a serving or less: its added sugar when it gives that, otherwise its total sugar. Open Food Facts&rsquo; estimate of added sugar isn&rsquo;t the label&rsquo;s figure, so with one, a sugar on the list is enough. Versions with no sugar or flavoring added aren&rsquo;t affected, and neither are plant yogurts and drinks, nut butters, puddings, ice cream, bars or pickles. Chips, sugars and alcoholic drinks keep their own ceiling instead. Like a ceiling, this only stops the score going higher, and your goals can&rsquo;t lift it above 75. When it lowers a score, the score breakdown shows it as &ldquo;Held at 75&rdquo;.</p>
 
     <h2 id="concern-levels">Four concern levels for ingredients</h2>
     <p>We rate additives, and other ingredients such as palm oil, when research points to a possible effect on health at the amounts found in food. Being processed isn&rsquo;t enough on its own: that&rsquo;s what the processing points are for. Each rated ingredient gets one of four levels.</p>
@@ -298,7 +302,7 @@
     <h2 id="data">Where the data comes from, and its limits</h2>
     <ul>
       <li><strong>Open Food Facts.</strong> Most product details, including ingredients, nutrition, categories and the NOVA group, come from <a href="https://world.openfoodfacts.org/">Open Food Facts</a>, a free, collaborative database of food products, available under the Open Database License.</li>
-      <li><strong>People who use Knowsie.</strong> When a product is missing or its label has changed, people photograph it. An AI model (Anthropic&rsquo;s Claude) reads the photos, the person checks the details and submits them, and they get a score right away. Our team checks every submission before it&rsquo;s added for everyone.</li>
+      <li><strong>People who use Knowsie.</strong> When a product is missing or its label has changed, people photograph it. An AI model (Anthropic&rsquo;s Claude) reads the photos if the person allows it, or they type the details themselves; they check the details and submit them, and they get a score right away. Our team checks every submission before it&rsquo;s added for everyone.</li>
       <li><strong>Our team.</strong> We correct products when their data is wrong, and we look after the ingredient database, with each ingredient&rsquo;s other names, E-numbers and names in several languages.</li>
     </ul>
     <p>To score a product, we match each ingredient on the label to our database. An ingredient we don&rsquo;t recognize yet can&rsquo;t change the score, so the app says so, for example &ldquo;Score based on 5 of 6 recognized ingredients&rdquo;, and lists the rest as &ldquo;Not yet in our database&rdquo;. We collect those names so we can add them.</p>
